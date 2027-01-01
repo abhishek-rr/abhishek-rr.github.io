@@ -1,5 +1,5 @@
 ---
-title: "Slop is good. It means you're out of that cave."
+title: "Slop is good."
 date: 2027-01-01
 description: "AI makes it easier to try things we otherwise wouldn't have attempted, even when the first result is slop."
 ---
