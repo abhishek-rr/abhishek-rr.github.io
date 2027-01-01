@@ -1,24 +1,17 @@
 const projects = [
   {
+    title: "Oridag",
+    tech: "TypeScript, Node.js, Electron",
+    description:
+      "An open-source tool for building reusable workflows with coding agents like Claude Code, Codex, and Kiro. Run them in the background and review their work as they go.",
+    link: "https://oridag.com/",
+  },
+  {
     title: "Semantic Image Inpainting",
     tech: "PyTorch, HPC",
     description:
       "Implemented GANs using contextual encoders on the STL-10 Dataset with hyperparameter search for novel insights. Programmed masked auto-encoders as a generator.",
     link: "https://github.com/abhishek-rr/CV-Image-inpaining",
-  },
-  {
-    title: "A.I Based Yoga Guru",
-    tech: "Posenet, OpenCV, Kotlin",
-    description:
-      "Android application using pose estimation and correction to improve exercises performed by users, with voice control navigation.",
-    link: null,
-  },
-  {
-    title: "Food Recommendation Engine",
-    tech: "React, Firebase, SPARQL",
-    description:
-      "Recipe recommendation app using mixed integer programming and the FoodOn RDF ontology for ingredient association logic.",
-    link: "https://grubmaster.net/",
   },
 ];
 
