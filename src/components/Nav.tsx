@@ -3,9 +3,10 @@
 import { useState } from "react";
 
 const links = [
-  { label: "experience", href: "#experience" },
-  { label: "projects", href: "#projects" },
-  { label: "contact", href: "#contact" },
+  { label: "experience", href: "/#experience" },
+  { label: "projects", href: "/#projects" },
+  { label: "blog", href: "/blog/" },
+  { label: "contact", href: "/#contact" },
 ];
 
 export default function Nav() {
@@ -14,7 +15,7 @@ export default function Nav() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 border-b border-surface-border bg-surface/80 backdrop-blur-md">
       <div className="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
-        <a href="#" className="text-terminal-green font-bold text-sm tracking-wider">
+        <a href="/" className="text-terminal-green font-bold text-sm tracking-wider">
           ~/abhishek
         </a>
 
