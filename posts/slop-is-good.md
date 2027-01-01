@@ -10,6 +10,10 @@ description: "AI makes it easier to try things we otherwise wouldn't have attemp
 
 Lately, I've been hooked on watching [xQc create video games with AI](https://www.youtube.com/watch?v=xn62VNS-IsM). His approach involves everything from motion capture to rage-prompting and occasionally gaslighting AI agents. It's entertaining to watch someone experiment without being constrained by how things are traditionally built.
 
+<figure style="max-width: 320px; margin-inline: auto;">
+  <a href="https://www.youtube.com/watch?v=4G2yx7JB-ww"><img src="https://abhishek-rr.github.io/blog/xqc-motion-capture.gif" alt="xQc in a bodysuit recording ping-pong swings for his AI-built game" width="320" height="307" loading="lazy" decoding="async" /></a>
+</figure>
+
 A lot of viewers criticize the games he produces for being slop. And sure enough, they are. But I find what happens afterward much more interesting.
 
 Once he has a playable game, he starts thinking about how to position the assets, how the physics should feel, and how to make the game challenging without making it frustrating. These are small, thoughtful decisions that eventually make a game enjoyable. Having a working prototype gives him a reason to care about them.
