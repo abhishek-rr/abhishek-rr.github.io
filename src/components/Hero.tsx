@@ -13,16 +13,15 @@ export default function Hero() {
             My name is Abhishek. I write software for a living and for fun.
           </p>
           <p>
-            These days I work as an engineer at Amazon,
-            where I spend a lot of time thinking about distributed systems,
-            developer tooling, and making old systems a little less painful to work with.
+            These days I work as an engineer at Amazon, where I spend a lot of time
+            building with autonomous agents and figuring out how to make them more useful and reliable.
           </p>
           <p>
-            Before that, I studied computer science at NYU Courant, and built financial systems at Fidelity.
+            Before that, I worked on distributed systems at Amazon Ads and financial systems at Fidelity.
+            I studied computer science at NYU Courant.
           </p>
           <p>
-            I enjoy turning messy, complicated codebases into something people can actually understand and maintain.
-            Outside of work, I'm usually tinkering with side projects, reading about AI reseach papers,
+            Outside of work, I'm usually tinkering with side projects, reading AI research papers,
             or going down rabbit holes on whatever I'm curious about that week.
           </p>
         </div>

@@ -7,7 +7,9 @@ const experiences = [
         title: "SDE II",
         period: "Dec 2025 - Present",
         bullets: [
-          "Developed intelligent pricing and QA AI agents, reducing on-call troubleshooting and accelerating QA cycles from days to hours through automated system analysis and test generation.",
+          "Developing tooling and developer experiences around AI coding agents.",
+          "Built an agent-driven software factory to automate customer issue resolution and engineering workflows.",
+          "Previously built AI agents for pricing and QA, reducing QA cycles from days to hours.",
         ],
       },
       {
