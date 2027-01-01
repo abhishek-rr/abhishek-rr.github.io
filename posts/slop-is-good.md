@@ -20,7 +20,7 @@ Once he has a playable game, he starts thinking about how to position the assets
 
 ## What happens after slop?
 
-I recently built a prototype of a workflow orchestration tool. Before writing any code, I spent a considerable amount of time thinking about what I wanted to build, why, and how.
+I recently built a prototype of a workflow orchestration tool called [Oridag](https://oridag.com). Before writing any code, I spent a considerable amount of time thinking about what I wanted to build, why, and how.
 
 But once the prototype started taking shape, questions that had initially seemed trivial became surprisingly difficult. How should the daemon work? How should approvals work? How could it integrate seamlessly with the cloud?
 
